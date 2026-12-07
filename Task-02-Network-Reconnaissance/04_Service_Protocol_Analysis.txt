@@ -1,0 +1,56 @@
+# SERVICE AND PROTOCOL ANALYSIS
+
+## 1. Introduction
+This document reviews common network services and communication protocols in the simulated SecureTech Solutions environment.
+
+## 2. Service Analysis
+
+| Service | Port | Protocol | Purpose | Security Consideration |
+|---|---|---|---|---|
+| HTTP | 80 | TCP | Web communication | Prefer HTTPS |
+| HTTPS | 443 | TCP | Secure web communication | Maintain valid TLS configuration |
+| SSH | 22 | TCP | Secure remote administration | Restrict authorized access |
+| DNS | 53 | UDP/TCP | Domain name resolution | Apply secure DNS configurations |
+| MySQL | 3306 | TCP | Database communication | Restrict database access |
+
+These are standard reference examples, not verified observations from a live network.
+
+## 3. Protocol Overview
+
+### TCP
+Transmission Control Protocol provides reliable, connection-oriented communication.
+
+### UDP
+User Datagram Protocol provides connectionless communication with lower overhead.
+
+### HTTP
+Hypertext Transfer Protocol supports communication between web clients and servers.
+
+### HTTPS
+HTTPS protects web communication using TLS encryption.
+
+### SSH
+Secure Shell provides encrypted remote administration.
+
+### DNS
+Domain Name System translates domain names into IP addresses.
+
+## 4. Security Observations
+- Unencrypted HTTP communication should be avoided for sensitive information.
+- TLS configurations should be reviewed.
+- Remote administration access should be restricted.
+- Database communication should be limited to trusted systems.
+- DNS infrastructure should be monitored and protected.
+
+## 5. Recommendations
+- Prefer HTTPS for web applications.
+- Use strong SSH authentication.
+- Restrict database connectivity.
+- Maintain updated network services.
+- Monitor network communication.
+- Disable unnecessary services.
+
+## 6. Conclusion
+Understanding network services and protocols helps identify security weaknesses and improve communication security across an organization's infrastructure.
+
+Prepared by: Shakthi R

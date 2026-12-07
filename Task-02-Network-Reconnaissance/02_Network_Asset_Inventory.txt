@@ -1,0 +1,44 @@
+# NETWORK ASSET INVENTORY
+
+## 1. Introduction
+This document identifies the network assets within the simulated SecureTech Solutions environment.
+
+## 2. Network Asset List
+
+| Asset ID | Asset Name | IP Address (Simulated) | Asset Type | Importance |
+|---|---|---|---|---|
+| N01 | Gateway Router | 192.0.2.1 | Router | High |
+| N02 | Web Server | 192.0.2.10 | Server | High |
+| N03 | Database Server | 192.0.2.20 | Server | Critical |
+| N04 | Firewall | 192.0.2.2 | Security Device | Critical |
+| N05 | Employee Workstation | 192.0.2.30 | Endpoint | Medium |
+| N06 | Network Switch | 192.0.2.3 | Network Device | High |
+
+Note: All IP addresses are documentation-only examples from the reserved TEST-NET-1 range, not live scan results.
+
+## 3. Asset Categories
+
+- Network Infrastructure: Routers, switches, and firewalls.
+- Servers: Web and database servers.
+- Endpoints: Employee computers.
+- Security Devices: Firewalls and monitoring systems.
+
+## 4. Asset Importance
+
+- Critical: Essential systems containing sensitive data or protecting infrastructure.
+- High: Important systems supporting business operations.
+- Medium: General employee devices and resources.
+- Low: Non-critical supporting assets.
+
+## 5. Security Considerations
+
+- Maintain an updated asset inventory.
+- Restrict network access to authorized users.
+- Apply security patches regularly.
+- Monitor network devices.
+- Protect critical servers with appropriate security controls.
+
+## 6. Conclusion
+A complete network asset inventory helps organizations understand their infrastructure and prioritize security protection.
+
+Prepared by: Shakthi R

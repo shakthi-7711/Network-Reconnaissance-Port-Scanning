@@ -1,0 +1,50 @@
+# NETWORK RECONNAISSANCE OVERVIEW
+
+## 1. Introduction
+Network reconnaissance is the process of collecting information about network assets, devices, services, and security configurations.
+
+This project uses a simulated network environment for educational cybersecurity assessment.
+
+## 2. Project Objectives
+- Understand basic network reconnaissance concepts.
+- Identify simulated network assets.
+- Review common network services and protocols.
+- Understand port scanning audit reports.
+- Identify potential network security risks.
+- Recommend appropriate security improvements.
+
+## 3. Assessment Environment
+- Organization: SecureTech Solutions (Simulated)
+- Assessment Type: Network Security Assessment
+- Environment: Simulated Lab
+- Assessment Purpose: Educational and defensive security analysis
+
+## 4. Network Components
+- Router
+- Firewall
+- Web Server
+- Database Server
+- Employee Workstations
+- Network Switch
+
+## 5. Reconnaissance Activities
+- Network asset identification
+- Host discovery review
+- Port and service inventory review
+- Protocol identification
+- Security configuration assessment
+
+## 6. Assessment Boundaries
+All assessment activities are restricted to simulated or explicitly authorized laboratory systems. No public or third-party systems are included.
+
+## 7. Expected Outcomes
+- Network asset inventory
+- Simulated port audit results
+- Service analysis
+- Security findings
+- Remediation recommendations
+
+## 8. Conclusion
+Network reconnaissance helps organizations understand their network infrastructure, identify exposed services, and improve their overall security posture.
+
+Prepared by: Shakthi R
